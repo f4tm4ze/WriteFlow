@@ -1,0 +1,186 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Quicksand',sans-serif;
+    background:linear-gradient(
+        135deg,
+        #FFF9F3,
+        #FFD6E0,
+        #FFFFFF
+    );
+
+    color:#444;
+    min-height:100vh;
+}
+
+.app{
+    max-width:1000px;
+    margin:auto;
+    padding:25px;
+}
+
+.header{
+    text-align:center;
+}
+
+.header h1{
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#666;
+}
+
+.export-buttons{
+    margin-top:20px;
+}
+
+.export-buttons button{
+    border:none;
+    padding:10px 18px;
+    border-radius:12px;
+    cursor:pointer;
+
+    background:#FF8FB1;
+    color:white;
+
+    margin:5px;
+
+    transition:.3s;
+}
+
+.export-buttons button:hover{
+    transform:translateY(-2px);
+}
+
+.toolbar{
+    margin-top:20px;
+
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+
+    background:rgba(255,255,255,.7);
+
+    backdrop-filter:blur(10px);
+
+    padding:15px;
+
+    border-radius:16px;
+}
+
+.toolbar button,
+.toolbar select,
+.toolbar input{
+    padding:8px 12px;
+
+    border-radius:10px;
+
+    border:1px solid #ddd;
+
+    background:white;
+}
+
+.toolbar button{
+    cursor:pointer;
+}
+
+.editor-section{
+    margin-top:20px;
+}
+
+.editor{
+    min-height:280px;
+
+    background:white;
+
+    padding:20px;
+
+    margin-top:10px;
+
+    border-radius:18px;
+
+    outline:none;
+
+    white-space:pre-wrap;
+    word-break:break-word;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.05);
+}
+
+.stats{
+    display:flex;
+    gap:15px;
+
+    margin-top:20px;
+}
+
+.card{
+    flex:1;
+
+    background:white;
+
+    padding:15px;
+
+    border-radius:16px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.05);
+}
+
+.card span{
+    display:block;
+    margin-top:10px;
+    font-weight:700;
+}
+
+.preview-section{
+    margin-top:20px;
+}
+
+.preview{
+    background:white;
+
+    min-height:120px;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    margin-top:10px;
+
+    white-space:pre-wrap;
+    word-break:break-word;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.05);
+}
+
+@media(max-width:768px){
+
+    .stats{
+        flex-direction:column;
+    }
+
+}
+.footer{
+    margin-top:40px;
+
+    padding:20px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,0.5);
+
+    backdrop-filter:blur(10px);
+
+    border-radius:16px;
+
+    color:#666;
+
+    font-size:14px;
+}
